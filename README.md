@@ -1,13 +1,13 @@
-# To-Do List
+# Tic-Tac-Toe
 
-A simple To-Do List application built using HTML, CSS, and JavaScript.
+A simple Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 
 ## Features
 
-- Add new tasks
-- Delete tasks
-- Change task status
-- Stores tasks using Local Storage
+- Two-player gameplay
+- Winner detection
+- Draw detection
+- Reset game button
 - Simple and responsive design
 
 ## Technologies Used
@@ -15,17 +15,16 @@ A simple To-Do List application built using HTML, CSS, and JavaScript.
 - HTML5
 - CSS3
 - JavaScript
-- Local Storage
 
 ## Live Demo
 
-https://jamhambo.github.io/To-Do-List/
+https://jamhambo.github.io/Tic-Tac-Toe/
 
 ## How to Run
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/JAMHAMBO/To-Do-List.git
+   git clone https://github.com/JAMHAMBO/Tic-Tac-Toe.git
    ```
 
 2. Open `index.html` in your browser.
