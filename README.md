@@ -18,13 +18,12 @@ A simple Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-https://jamhambo.github.io/Tic-Tac-Toe/
-
+https://jamhambo.github.io/Tic-Tac-Toe-MP/
 ## How to Run
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/JAMHAMBO/Tic-Tac-Toe.git
+   git clone https://github.com/JAMHAMBO/Tic-Tac-Toe-MP.git
    ```
 
 2. Open `index.html` in your browser.
